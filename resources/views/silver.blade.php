@@ -2492,7 +2492,7 @@
                     </tr>
                 </table>
 
-                <a href="contact-btn" class="yellow-cta" id="openContact">
+                <a href="#" class="yellow-cta" id="enquireNow">
                     Enquire Now →
                 </a>
 
@@ -2903,7 +2903,8 @@
         const closeContactButton = document.getElementById("closecontact");
         const contactTriggers = [
             document.getElementById("openContact"),
-            document.getElementById("footerContact")
+            document.getElementById("footerContact"),
+            document.getElementById("enquireNow")
         ].filter(Boolean);
 
         function openContactPopup(event) {
