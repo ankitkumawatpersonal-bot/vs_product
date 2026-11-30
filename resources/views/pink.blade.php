@@ -1968,7 +1968,7 @@
         }
 
         .yellow-title {
-            background: linear-gradient(135deg, #E97A4C,#F79772, #C45D38);
+            background: linear-gradient(135deg, #C45D38, #F79772, #C45D38);
             color: #073b77;
             text-align: center;
             font-size: clamp(32px, 4vw, 57px);
@@ -2151,7 +2151,7 @@
     height: 4px;
     margin: 18px auto 0;
     border-radius: 10px;
-    background: linear-gradient(90deg, #b88632, #f4d58d, #b88632);
+    background: linear-gradient(135deg, #C45D38, #F79772, #C45D38);
 }
 
 .higher-para {
