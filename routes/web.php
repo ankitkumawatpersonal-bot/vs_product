@@ -10,3 +10,5 @@ Route::view('/white', 'white');
 Route::view('/silver', 'silver');
 Route::view('/platinum', 'platinum');
 Route::view('/solder', 'solder');
+Route::view('/casting-equipment', 'casting-equipment');
+Route::view('/filing-equipment', 'filing-equipment');
