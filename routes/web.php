@@ -12,3 +12,7 @@ Route::view('/platinum', 'platinum');
 Route::view('/solder', 'solder');
 Route::view('/casting-equipment', 'casting-equipment');
 Route::view('/filing-equipment', 'filing-equipment');
+Route::view('/electro-polish', 'electro-polish');
+Route::view('/rhodium-machine', 'rhodium-machine');
+Route::view('/laser-welding-machine', 'laser-welding-machine');
+Route::view('/powder-investment-machine', 'powder-investment-machine');

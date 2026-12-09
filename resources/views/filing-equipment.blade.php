@@ -2636,6 +2636,351 @@
     cursor: pointer;
 }
 
+
+
+/* ==================================
+   HEADER & NAVBAR
+================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px clamp(20px, 5vw, 75px);
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(25, 27, 25, 0.08);
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform .25s ease;
+}
+
+.img:hover {
+    transform: scale(1.05);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(55px, 2vw, 30px);
+}
+
+.navbar a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 2px;
+    color: #000;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color .25s ease;
+}
+
+.navbar a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #9b0101;
+    transition: width .25s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #9b0101;
+}
+
+.navbar a:hover::after,
+.navbar a.active::after {
+    width: 100%;
+}
+
+/* Hamburger Button */
+
+.menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #9b0101;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: #fff;
+    border-radius: 3px;
+    transition: .25s ease;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Dropdown Menus */
+
+.product-menu {
+    position: relative;
+}
+
+.product-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.product-popup,
+.product-popup1,
+.product-popup2,
+.product-popup3 {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    max-height: 75vh;
+    overflow-y: auto;
+    padding: 12px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .15);
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: .25s ease;
+    z-index: 1000;
+}
+
+.product-popup  { width: 160px; }
+.product-popup1 { width: 240px; }
+.product-popup2 { width: 200px; }
+.product-popup3 { width: 120px; }
+
+.product-menu:hover .product-popup,
+.product-menu:hover .product-popup1,
+.product-menu:hover .product-popup2,
+.product-menu:hover .product-popup3 {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.product-popup a,
+.product-popup1 a,
+.product-popup2 a,
+.product-popup3 a {
+    display: block;
+    padding: 9px 12px;
+    margin: 0;
+    color: #222;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.product-popup a:hover,
+.product-popup1 a:hover,
+.product-popup2 a:hover,
+.product-popup3 a:hover,
+.product-popup a.active {
+    background: #9b0101;
+    color: #fff;
+}
+
+.product-popup a::after,
+.product-popup1 a::after,
+.product-popup2 a::after,
+.product-popup3 a::after {
+    display: none;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .header {
+        min-height: 75px;
+        padding: 8px 22px;
+    }
+
+    .img {
+        width: 62px;
+        height: 62px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        max-height: calc(100dvh - 75px);
+        overflow-y: auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 22px 20px;
+        margin: 0;
+        background: #fff;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, .12);
+    }
+
+    .navbar.open {
+        display: flex;
+    }
+
+    .navbar > a,
+    .navbar .product-menu > .product-link {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding: 13px 5px;
+        font-size: 15px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .navbar a::after {
+        display: none;
+    }
+
+    .product-menu {
+        width: 100%;
+    }
+
+    .product-popup,
+    .product-popup1,
+    .product-popup2,
+    .product-popup3 {
+        display: none;
+        position: static;
+        width: 100%;
+        max-height: none;
+        overflow: visible;
+        padding: 5px 12px;
+        background: #fff8f8;
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .product-menu.mobile-open .product-popup,
+    .product-menu.mobile-open .product-popup1,
+    .product-menu.mobile-open .product-popup2,
+    .product-menu.mobile-open .product-popup3 {
+        display: flex;
+    }
+
+    .product-popup a,
+    .product-popup1 a,
+    .product-popup2 a,
+    .product-popup3 a {
+        font-size: 14px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .header {
+        min-height: 65px;
+        padding: 6px 14px;
+    }
+
+    .img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .menu-toggle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .navbar {
+        padding: 10px 15px 18px;
+        max-height: calc(100dvh - 65px);
+    }
+
+    .navbar > a,
+    .navbar .product-menu > .product-link {
+        font-size: 14px;
+        padding: 12px 5px;
+    }
+}
+
+/* Small Mobile */
+
+@media (max-width: 360px) {
+
+    .header {
+        padding: 6px 10px;
+    }
+
+    .img {
+        width: 46px;
+        height: 46px;
+    }
+
+    .menu-toggle {
+        width: 38px;
+        height: 38px;
+    }
+
+    .navbar {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+
+
     </style>
 </head>
 <body>
@@ -2649,13 +2994,14 @@
                 <span></span>
                 <span></span>
                 <span></span>
-                <span></span>
             </button>
 
             <nav class="navbar" id="navbar">
                 <a href="/" >Home</a> 
                 <div class="product-menu">
-                    <a href="#alloys" > Alloys <i class="fa-solid fa-chevron-down"></i></a>
+                    <a href="#alloys" class="product-link active">
+                        Alloys <i class="fa-solid fa-chevron-down"></i>
+                    </a>
 
                     <div class="product-popup">
                         <a href="/yellow"> Yellow Alloys </a>
@@ -2697,7 +3043,9 @@
                 <a href="/"> Diamond Testing Machine </a>
                 <a href="/"> Gold Testing Machine </a>
                 <div class="product-menu">
-                    <a href="#cansumables" class="product-link"> About<i class="fa-solid fa-chevron-down"></i></a>
+                    <a href="#cansumables" class="product-link">
+                        About <i class="fa-solid fa-chevron-down"></i>
+                    </a>
                     <div class="product-popup3">
                         <a href="/chemical-cansumables"> About Us </a>
                         <a class="contact-btn" id="openContact">Contact Us</a>
@@ -3351,7 +3699,7 @@
                 if (!link) return;
 
                 link.addEventListener("click", event => {
-                    if (window.innerWidth <= 820) {
+                    if (window.innerWidth <= 1024) {
                         event.preventDefault();
                         const wasOpen = menu.classList.contains("mobile-open");
                         productMenus.forEach(item => item.classList.remove("mobile-open"));
@@ -3364,14 +3712,14 @@
                 link.addEventListener("click", () => {
                     const isDropdownHeading =
                         link.classList.contains("product-link");
-                    if (window.innerWidth <= 820 && !isDropdownHeading) {
+                    if (window.innerWidth <= 1024 && !isDropdownHeading) {
                         closeMobileMenu();
                     }
                 });
             });
 
             window.addEventListener("resize", () => {
-                if (window.innerWidth > 820) closeMobileMenu();
+                if (window.innerWidth > 1024) closeMobileMenu();
             });
         }
 
