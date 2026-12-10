@@ -737,7 +737,7 @@
     color: #fff;
     background:
       linear-gradient(90deg, #111 5%, rgba(0,0,0,.85) 40%, rgba(0,0,0,.15)),
-      url("powder.png") center/cover no-repeat;
+      url("powder1.png") center/cover no-repeat;
 }.hero-content {
     max-width: 620px;
 }.hero-content span {
@@ -1271,7 +1271,9 @@
                 <div class="product-menu">
                     <a href="#equipment" class="active"> Equipment <i class="fa-solid fa-chevron-down"></i></a>
                     <div class="product-popup1">
-                        <a href="/casting-equipment"> Casting Machine </a>
+                        <a href="/burnout-furnace"> Burnout Furnace</a>
+                        <a href="/casting-equipment"> Casting Machine</a>
+                        <a href="/master-blasting"> Master Blasting</a>
                         <a href="/electro-polish"> Electro Polish </a>
                         <a href="/rhodium-machine"> Rhodium Machine </a>
                         <a href="/laser-welding-machine"> Laser Welding Machine </a>
@@ -1282,10 +1284,10 @@
                 <div class="product-menu">
                     <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
                     <div class="product-popup2">
-                        <a href="/chemical-cansumables"> Chemical Cansumables </a>
+                        <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
-                        <a href="/burnout-furnace"> Burnout Furnace</a>
+                        <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
                         <a href="/microscope"> Microscope </a>
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
@@ -1333,7 +1335,7 @@
 
     <div>
         <img
-        src="powder.png"
+        src="powder1.png"
         alt="Professional Jewellery Vacuum Casting Machine"
         loading="lazy">
     </div>
@@ -1488,7 +1490,7 @@
 
                 <div class="product-img">
                     <img
-                        src="{{ asset('electro-polishing.png') }}"
+                        src="{{ asset('lite1.png') }}"
                         alt="Induction Melting Furnace"
                         loading="lazy">
                 </div>
@@ -1552,13 +1554,13 @@
 
         <div class="product-card">
 
-            <a href="{{ url('/micro-motor') }}"
+            <a href="{{ url('/master-blasting') }}"
             class="product-image-link">
 
                 <div class="product-img">
                     <img
-                        src="{{ asset('micro motor.png') }}"
-                        alt="Jewellery Finishing Equipment"
+                        src="{{ asset('master blasting.png') }}"
+                        alt="Centrifugal Casting Machine"
                         loading="lazy">
                 </div>
 
@@ -1568,15 +1570,16 @@
 
                 <small>04 / PRECISION FINISHING</small><br>
 
-                <a href="{{ url('/micro-motor') }}"
+                <a href="{{ url('/centrifugal-casting-machine') }}"
                 class="product-title">
-                    <h3> Micro Motor </h3>
+                    <h3> Master Blasting Machine </h3>
                 </a>
 
                 <p>
-                    Designed for precision grinding, polishing and
-                    detailing of jewellery components, ensuring
-                    smooth operation and refined finishing.
+                    Designed for efficient abrasive blasting and uniform 
+                    surface treatment of jewellery components, helping 
+                    achieve consistent texture, effective cleaning and 
+                        professional finishing.
                 </p>
 
             </div>
@@ -1590,7 +1593,7 @@
 
                 <div class="product-img">
                     <img
-                        src="{{ asset('electro-polish.png') }}"
+                        src="{{ asset('rhodium machine1.png') }}"
                         alt="Rhodium Plating Machine"
                         loading="lazy">
                 </div>
@@ -1779,6 +1782,25 @@
 
                 <a href="/about">About Us</a>
                 <a href="#" id="footerContact">Contact Us</a>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-column contact" id="contect">
+                <h3>CONTACT US</h3>
+
+                <h4>SALES INQUIRY</h4>
+                <p>
+                    Phone : +91 9321116437<br>
+                    Email : vsproduct7@gmail.com
+                </p>
+
+                <!-- <h4>FOLLOW US</h4>
+
+                <div class="social-icons">
+                    <a href="https://www.youtube.com/@LDTECS" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/ld_tecs/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/authwall?trk=bf&trkInfo=AQF6SVfDW8dMpQAAAaGgRYjQDDWKlkCxtYSNKhF1yF23BYZARKJpU-uVm1s6s28WnW9_c-7nLmx5buf2Q9Yxv0JXgiVC_K0sQmz0BFS_A6KRG4uwJWtbZ191Nsi2ch4PtaQ2G-s=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fldtecs%2F%3FviewAsMember%3Dtrue" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div> -->
             </div>
 
         </div>
