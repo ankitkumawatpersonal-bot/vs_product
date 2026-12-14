@@ -315,7 +315,7 @@ section.alt{background:linear-gradient(180deg,#fff,#fffafa)}
   </div>
   
   <div class="hero-img three">
-    <a href="#elite"><img src="{{ asset('elite.jpeg') }}" alt="Classifier Elite"><span>Elite</span></a>
+    <a href="#elite"><img src="{{ asset('Elite.jpeg') }}" alt="Classifier Elite"><span>Elite</span></a>
     <a href="#lite"><img src="{{ asset('lite1.png') }}" alt="Classifier Lite"><span>Lite</span></a>
    <a href="#nano"><img src="{{ asset('nano2.png') }}" alt="Classifier Nano"><span>Nano</span></a>
    
@@ -396,7 +396,7 @@ section.alt{background:linear-gradient(180deg,#fff,#fffafa)}
   <h2 class="title">Classifier Elite</h2>
   <p class="sub">Professional Lab-Grade Screening — High-capacity desktop classifier with large trays, 16 MP auto-focus camera, Full HD IPS display and cloud storage — built for jewellers and trade houses that screen at volume.</p>
   <div class="prod rev">
-   <div class="pimg"><img src="{{ asset('elite.jpeg') }}" alt="LDTECS Classifier Elite Diamond Testing Machine"></div>
+   <div class="pimg"><img src="{{ asset('Elite.jpeg') }}" alt="LDTECS Classifier Elite Diamond Testing Machine"></div>
    <div class="card"><div class="ic"><i class="fa-solid fa-gem"></i></div><h3>Key Features</h3><ul><li>Identifies synthetic and simulant diamonds like CVD, HPHT, CZ, Treated</li><li>98% accuracy in synthetic diamond detection</li><li>70% accuracy in simulant detection</li><li>Advanced AI algorithms for high-confidence detection</li><li>Detects loose diamonds and mounted in jewellery</li><li>Detects rough and polished diamonds</li><li>Detects diamonds primarily through D to K colour</li><li>Detects all shapes and sizes from 0.001 Cts and larger</li><li>Simple and user-friendly software interface</li><li>Tamper-proof and consistently reliable operation</li></ul><h4 class="sh">Software Features</h4><ul><li>16 MP auto-focus camera for high-resolution diamond images</li><li>20X+ zoom capability for microscopic clarity</li><li>256 GB local storage for offline record keeping</li><li>15 GB cloud storage (free) with upgradable options</li><li>Email sharing of records and reports</li><li>Custom theme report generation of result</li><li>QR code generation for linking to uploaded report URL</li><li>Auto-save records with minimal manual steps</li><li>Auto-delete old records to manage storage efficiently</li><li>Wi-Fi connectivity for real-time sync and updates</li></ul></div>
   </div>
   
