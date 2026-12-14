@@ -18,4 +18,5 @@ Route::view('/electro-polish', 'electro-polish');
 Route::view('/rhodium-machine', 'rhodium-machine');
 Route::view('/laser-welding-machine', 'laser-welding-machine');
 Route::view('/powder-investment-machine', 'powder-investment-machine');
+Route::view('/elctro-polish-chemical', 'elctro-polish-chemical');
 Route::view('/about-us', 'about-us');

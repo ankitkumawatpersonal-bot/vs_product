@@ -1608,7 +1608,7 @@
 
 .about-main-image {
     width: 100%;
-    height: 440px;
+    height: 400px;
     object-fit: cover;
     border-radius: 5px;
     display: block;
@@ -1741,8 +1741,8 @@
 
 .about-product-card img {
     width: 100%;
-    height: 210px;
-    object-fit: cover;
+    height: 300px;
+    /* object-fit: cover; */
     display: block;
     background: #f5f5f5;
 }
@@ -2007,14 +2007,11 @@
             <div class="product-menu">
                 <a href="#equipment" class="product-link"> Equipment<i class="fa-solid fa-chevron-down"></i></a>
                 <div class="product-popup1">
-                    <a href="/casting-equipment"> Casting Equipment </a>
-                    <!-- <a href="/filing-equipment"> Filing Equipment </a> -->
+                    <a href="/burnout-furnace"> Burnout Furnace</a>
+                    <a href="/casting-equipment"> Casting Machine</a>
+                    <a href="/master-blasting"> Master Blasting</a>
                     <a href="/electro-polish"> Electro Polish </a>
-                    <!-- <a href="/polishing-machine"> Polishing Machine </a> -->
-                    <!-- <a href="/micro-setting-machine"> Micro Setting Machine </a> -->
                     <a href="/rhodium-machine"> Rhodium Machine </a>
-                    <!-- <a href="/refinery-machine"> Refinery Machine </a> -->
-                    <!-- <a href="/ultrasonic-handwash"> UltraSonic Handwash </a> -->
                     <a href="/laser-welding-machine"> Laser Welding Machine </a>
                     <a href="/powder-investment-machine"> Powder Investment Machine </a>                        
                 </div>
@@ -2023,10 +2020,8 @@
             <div class="product-menu">
                 <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
                 <div class="product-popup2">
-                    <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
                     <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                     <a href="/plating-solution"> Plating Solution </a>
-                    <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
                     <a href="/microscope"> Microscope </a>
                     <a href="/micro-motor"> Micro Motor </a>
                 </div>
@@ -2075,7 +2070,7 @@
             <div class="about-intro-grid">
 
                 <div class="about-image-wrapper">
-                    <img src="{{ asset('rhodium machine.png') }}"
+                    <img src="{{ asset('vs building.png') }}"
                          alt="VS Product Jewellery Machinery"
                          class="about-main-image">
 
@@ -2190,7 +2185,7 @@
             <div class="about-products-grid">
 
                 <div class="about-product-card">
-                    <img src="{{ asset('images/dust-burnout.jpg') }}"
+                    <img src="{{ asset('dust.png') }}"
                          alt="Jewellery Dust Burnout Machine">
                     <div class="about-product-info">
                         <h3>Jewellery Dust Burnout</h3>
@@ -2203,7 +2198,7 @@
                 </div>
 
                 <div class="about-product-card">
-                    <img src="{{ asset('images/burnout-furnace.jpg') }}"
+                    <img src="{{ asset('burnout.png') }}"
                          alt="Burnout Furnace">
                     <div class="about-product-info">
                         <h3>Burnout Furnace</h3>
@@ -2216,27 +2211,29 @@
                 </div>
 
                 <div class="about-product-card">
-                    <img src="{{ asset('images/cam-machine.jpg') }}"
+                    <img src="{{ asset('lite1.png') }}"
                          alt="Jewellery CAM Machine">
                     <div class="about-product-info">
-                        <h3>CAM Machine</h3>
+                        <h3> Electro Polish</h3>
                         <p>
-                            Supports precision-based jewellery
-                            designing and manufacturing with
-                            advanced machining technology.
+                            Discover advanced electro polishing 
+                            solutions designed to deliver smooth 
+                            surfaces, brilliant shine and superior 
+                            finishing for jewellery manufacturing.
                         </p>
                     </div>
                 </div>
 
                 <div class="about-product-card">
-                    <img src="{{ asset('images/jewellery-wax.jpg') }}"
+                    <img src="{{ asset('rhodium machine1.png') }}"
                          alt="Jewellery Wax">
                     <div class="about-product-info">
-                        <h3>Jewellery Wax</h3>
+                        <h3> Rhodium Machine</h3>
                         <p>
-                            Suitable for lost-wax casting processes,
-                            helping jewellery makers create detailed
-                            patterns and designs.
+                            Achieve brilliant shine, superior surface 
+                            protection and a premium white finish with 
+                            our advanced rhodium plating solutions for 
+                            modern jewellery manufacturing.
                         </p>
                     </div>
                 </div>
@@ -2354,7 +2351,7 @@
                 to take your business to the next level.
             </p>
 
-            <a href="{{ url('/contact') }}">
+            <a href="#" class="gold-btn" id="contactUs">
                 GET IN TOUCH &nbsp; →
             </a>
         </div>
@@ -2529,7 +2526,8 @@
         const contactTriggers = [
             document.getElementById("openContact"),
             document.getElementById("footerContact"),
-            document.getElementById("enquireNow")
+            document.getElementById("enquireNow"),
+            document.getElementById("contactUs")
         ].filter(Boolean);
 
         function openContactPopup(event) {

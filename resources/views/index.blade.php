@@ -2789,10 +2789,8 @@
                 <div class="product-menu">
                     <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
                     <div class="product-popup2">
-                        <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
-                        <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
                         <a href="/microscope"> Microscope </a>
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
@@ -2834,7 +2832,7 @@
 
                         <p>Innovation • Quality • Technology</p>
 
-                        <a href="/about" class="slider-btn">
+                        <a href="/about-us" class="slider-btn">
                             Explore More
                         </a>
 
@@ -2866,7 +2864,7 @@
                                 in Jewellery Manufacturing.
                             </p>
 
-                            <a href="/jewellery" class="slide-btn1">
+                            <a href="/yellow" class="slide-btn1">
                                 Our Products
                             </a>
 
@@ -2900,7 +2898,7 @@
                                 Long-Lasting Jewellery Finish.
                             </p>
 
-                            <a href="/jewellery" class="slide-btn2">
+                            <a href="/rhodium-machine" class="slide-btn2">
                                 Our Products
                             </a>
 
@@ -2921,22 +2919,22 @@
 
                         <img
                             class="legor"
-                            src="{{ asset('elite0.png') }}"
+                            src="{{ asset('master blasting.png') }}"
                             alt="SRS Spin Grinder"
                         >
 
                         <div class="alloy">
 
-                            <h1>SRS Spin Grinder</h1>
+                            <h1> Master Blasting Machine</h1>
 
-                            <h2>Automation for Jewellery Grinding & Filing</h2>
+                            <h2>Advanced Automation for Jewellery Surface Finishing</h2>
 
                             <p>
-                                Smarter jewellery grinding with
-                                advanced automation technology.
+                                Advanced automation for precise jewellery grinding, 
+                                efficient dust management and consistent surface finishing.
                             </p>
 
-                            <a href="/jewellery" class="slide-btn2">
+                            <a href="/master-blasting" class="slide-btn2">
                                 Our Products
                             </a>
 
@@ -2968,7 +2966,7 @@
                                 Detachable tank for Gold, Sliver & Brass
                             </p>
 
-                            <a href="/jewellery" class="slide-btn2">
+                            <a href="/electro-polish" class="slide-btn2">
                                 Our Products
                             </a>
 
@@ -3002,7 +3000,7 @@
                                 Better Castings.
                             </p>
 
-                            <a href="/jewellery" class="slide-btn2">
+                            <a href="/powder-investment-machine" class="slide-btn2">
                                 Our Products
                             </a>
 
@@ -3036,7 +3034,7 @@
                                 Precision Jewellery Manufacturing.
                             </p>
 
-                            <a href="/jewellery" class="slide-btn1">
+                            <a href="/burnout-furnace" class="slide-btn1">
                                 Our Products
                             </a>
 
@@ -3110,8 +3108,8 @@
 
             <div class="box1 product-card">
 
-                <a href="/" class="product-image-link">
-                    <img class="product-image elite" src="elite0.png" alt="Classifier Elite" id="zoomImage">
+                <a href="/master-blasting" class="product-image-link">
+                    <img class="product-image elite" src="master blasting.png" alt="Master Blasting Machine" id="zoomImage">
                 </a>
 
                 <div class="diem">
@@ -3123,8 +3121,8 @@
 
             <div class="box1 product-card">
 
-                <a href="/" class="product-image-link">
-                    <img class="product-image lite" src="lite1.png" alt="Classifier Lite" id="zoomLite">
+                <a href="/electro-polish" class="product-image-link">
+                    <img class="product-image lite" src="lite1.png" alt="Electro Polish Machine" id="zoomLite">
                 </a>
 
                 <div class="diem">
@@ -3136,8 +3134,8 @@
 
             <div class="box1 product-card">
 
-                <a href="/nano" class="product-image-link">
-                    <img class="product-image nano" src="nano5.png" alt="Classifier Nano" id="zoomNano">
+                <a href="/burnout-furnace" class="product-image-link">
+                    <img class="product-image nano" src="nano5.png" alt="Burnout Furnace" id="zoomNano">
                 </a>
 
                 <div class="diem">
@@ -3197,7 +3195,7 @@
                         </div>
 
                         <div class="client-card">
-                            <img src="evident.png" alt="Evident">
+                            <p style="font-size: 25px; font-weight: 600; color: #1f388d;"> Olympus <img src="evident.png" alt="Evident"> </p>
                         </div>
 
                         <div class="client-card">
@@ -3229,7 +3227,39 @@
                         </div>
 
                         <div class="client-card">
-                            <img src="evident.png" alt="">
+                            <p style="font-size: 25px; font-weight: 600; color: #1f388d;"> Olympus <img src="evident.png" alt=""> </p>
+                        </div>
+
+                        <div class="client-card">
+                            <img src="fine.png" alt="">
+                        </div>
+
+                        <div class="client-card">
+                            <img src="gold.png" alt="">
+                        </div>
+
+                        <div class="client-card1">
+                            <img src="oralux.png" alt="">
+                        </div>
+
+                        <div class="client-card">
+                            <img src="precious1.png" alt="">
+                        </div>
+
+                        <div class="client-card1">
+                            <img src="srs.png" alt="">
+                        </div>
+
+                    </div>
+
+                    <div class="marquee-group" aria-hidden="true">
+
+                        <div class="client-card">
+                            <img src="legor.webp" alt="">
+                        </div>
+
+                        <div class="client-card">
+                            <p style="font-size: 25px; font-weight: 600; color: #1f388d;"> Olympus <img src="evident.png" alt=""> </p>
                         </div>
 
                         <div class="client-card">

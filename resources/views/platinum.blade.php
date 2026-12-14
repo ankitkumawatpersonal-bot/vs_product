@@ -2744,7 +2744,7 @@
                         About <i class="fa-solid fa-chevron-down"></i>
                     </a>
                     <div class="product-popup3">
-                        <a href="/chemical-cansumables"> About Us </a>
+                        <a href="/about-us"> About Us </a>
                         <a class="contact-btn" id="openContact">Contact Us</a>
                     </div>
                 </div>
