@@ -1969,8 +1969,8 @@
                     </div>
                 </div>
                 
-                <a href="/"> Diamond Testing Machine </a>
-                <a href="/"> Gold Testing Machine </a>
+                <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
+                <a href="/gold-testing-machine"> Gold Testing Machine </a>
                 <div class="product-menu">
                     <a href="#cansumables" class="product-link">
                         About <i class="fa-solid fa-chevron-down"></i>

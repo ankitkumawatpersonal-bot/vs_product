@@ -1281,17 +1281,15 @@
                 <div class="product-menu">
                     <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
                     <div class="product-popup2">
-                        <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
-                        <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
                         <a href="/microscope"> Microscope </a>
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
                 </div>
                 
-                <a href="/"> Diamond Testing Machine </a>
-                <a href="/"> Gold Testing Machine </a>
+                <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
+                <a href="/gold-testing-machine"> Gold Testing Machine </a>
                 <div class="product-menu">
                     <a href="#cansumables" class="product-link">
                         About <i class="fa-solid fa-chevron-down"></i>

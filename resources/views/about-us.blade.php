@@ -2013,7 +2013,7 @@
                     <a href="/electro-polish"> Electro Polish </a>
                     <a href="/rhodium-machine"> Rhodium Machine </a>
                     <a href="/laser-welding-machine"> Laser Welding Machine </a>
-                    <a href="/powder-investment-machine"> Powder Investment Machine </a>                        
+                    <a href="/powder-investment-machine"> Powder Investment Machine </a>
                 </div>
             </div>
 
@@ -2027,8 +2027,8 @@
                 </div>
             </div>
             
-            <a href="/"> Diamond Testing Machine </a>
-            <a href="/"> Gold Testing Machine </a>
+            <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
+            <a href="/gold-testing-machine"> Gold Testing Machine </a>
             <div class="product-menu">
                 <a href="#cansumables" class="product-link active">
                     About <i class="fa-solid fa-chevron-down"></i>
@@ -2075,7 +2075,7 @@
                          class="about-main-image">
 
                     <div class="about-experience">
-                        <h3>2010</h3>
+                        <h3>2018</h3>
                         <p>Our Foundation</p>
                     </div>
                 </div>
@@ -2090,7 +2090,7 @@
                     <p class="about-description">
                         VS PRODUCT is a manufacturer and supplier of
                         advanced equipment and machinery for the jewellery
-                        industry. Since our foundation in 2010, we have
+                        industry. Since our foundation in 2018, we have
                         focused on delivering reliable, efficient and
                         high-quality solutions for jewellery manufacturers.
                     </p>
@@ -2308,32 +2308,32 @@
             <div class="about-stats-grid">
 
                 <div class="about-stat-item">
-                    <h3>2010</h3>
+                    <h3>2018</h3>
                     <p>FOUNDING YEAR</p>
                 </div>
 
                 <div class="about-stat-item">
-                    <h3>2000+</h3>
+                    <h3>750+</h3>
                     <p>HAPPY CUSTOMERS</p>
                 </div>
 
                 <div class="about-stat-item">
-                    <h3>190+</h3>
+                    <h3>90+</h3>
                     <p>COMPANIES WORKED WITH</p>
                 </div>
 
                 <div class="about-stat-item">
-                    <h3>02</h3>
+                    <h3>01</h3>
                     <p>OFFICES</p>
                 </div>
 
                 <div class="about-stat-item">
-                    <h3>21+</h3>
+                    <h3>6+</h3>
                     <p>TEAM MEMBERS</p>
                 </div>
 
                 <div class="about-stat-item">
-                    <h3>750+</h3>
+                    <h3>323+</h3>
                     <p>PROJECTS COMPLETED</p>
                 </div>
 
