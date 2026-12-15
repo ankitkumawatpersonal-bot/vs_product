@@ -2167,10 +2167,12 @@
                 <h3>QUICK LINK</h3>
 
                 <a href="/">Home</a>
-                <a href="/"> Jewellery</a>
-                <a href="/">Our Product</a>
-
-                <a href="/about">About Us</a>
+                <a href="/yellow"> Yellow Alloys </a>
+                <a href="/burnout-furnace"> Burnout Furnace</a>
+                <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
+                <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
+                <a href="/gold-testing-machine"> Gold Testing Machine </a>
+                <a href="/about-us">About Us</a>
                 <a href="/" id="footerContact">Contact Us</a>
             </div>
             <!-- Contact -->
@@ -2179,8 +2181,8 @@
 
                 <h4>SALES INQUIRY</h4>
                 <p>
-                    Phone : +91 9321116437<br>
-                    Email : vsproduct7@gmail.com
+                    Phone : +91 2613178288<br>
+                    Email : info@vsproduct.in
                 </p>
 
                 <!-- <h4>FOLLOW US</h4>
@@ -2316,54 +2318,45 @@
             if (event.key === "Escape") closeContactPopup();
         });
 
-        // Contact form submission
+        // Contact form submission - WhatsApp
         const contactForm = document.getElementById("contactForm");
 
         if (contactForm) {
-            contactForm.addEventListener("submit", async event => {
+            contactForm.addEventListener("submit", function(event) {
                 event.preventDefault();
 
-                const submitButton = contactForm.querySelector(".submit-btn");
-                const status = document.getElementById("formStatus");
+                const name = document.getElementById("name").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const phone = document.getElementById("phone").value.trim();
+                const message = document.getElementById("message").value.trim();
 
-                if (submitButton) {
-                    submitButton.disabled = true;
-                    submitButton.textContent = "Sending...";
+                const whatsappNumber = "912613178288";
+
+                const whatsappMessage = `New Website Enquiry - VS PRODUCTS
+
+                    Name: ${name}
+                    Email: ${email}
+                    Phone: ${phone}
+
+                    Message: ${message}`;
+
+                const whatsappURL =
+                    `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+                // Open WhatsApp
+                const newTab = window.open("about:blank", "_blank");
+
+                if (newTab) {
+                    newTab.location.href = whatsappURL;
+                } else {
+                    window.location.href = whatsappURL;
                 }
 
-                try {
-                    const response = await fetch("/contact-submit", {
-                        method: "POST",
-                        headers: { "Accept": "application/json" },
-                        body: new FormData(contactForm)
-                    });
-                    const result = await response.json();
+                const status = document.getElementById("formStatus");
 
-                    if (!response.ok) {
-                        throw new Error(result.message || "Something went wrong.");
-                    }
-
-                    if (status) {
-                        status.textContent = result.message || "Message sent successfully.";
-                        status.style.color = "#25D366";
-                    }
-
-                    contactForm.reset();
-
-                    setTimeout(() => {
-                        closeContactPopup();
-                        if (status) status.textContent = "";
-                    }, 2000);
-                } catch (error) {
-                    if (status) {
-                        status.textContent = error.message;
-                        status.style.color = "red";
-                    }
-                } finally {
-                    if (submitButton) {
-                        submitButton.disabled = false;
-                        submitButton.textContent = "Send Message";
-                    }
+                if (status) {
+                    status.textContent = "WhatsApp is opening...";
+                    status.style.color = "#25D366";
                 }
             });
         }
