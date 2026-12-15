@@ -2211,7 +2211,7 @@
                 </div>
 
                 <div class="about-product-card">
-                    <img src="{{ asset('lite1.png') }}"
+                    <img src="{{ asset('electro-polish.png') }}"
                          alt="Jewellery CAM Machine">
                     <div class="about-product-info">
                         <h3> Electro Polish</h3>
@@ -2668,7 +2668,7 @@
 
     </script>
 
-    <a href="https://wa.me/917240713574"
+    <a href="https://wa.me/912613178288"
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"

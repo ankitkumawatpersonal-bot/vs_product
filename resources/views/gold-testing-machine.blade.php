@@ -265,7 +265,7 @@ section.alt{background:linear-gradient(180deg,#fff,#fffafa)}
             <div class="product-popup2">
                 <a href="/elctro-polish-chemical">Electro Polish Chemical</a>
                 <a href="/plating-solution">Plating Solution</a>
-                <a href="/microscope">Microscope</a>
+                <!-- <a href="/microscope">Microscope</a> -->
                 <a href="/micro-motor">Micro Motor</a>
             </div>
         </div>
@@ -294,7 +294,7 @@ section.alt{background:linear-gradient(180deg,#fff,#fffafa)}
             <p>Buy and sell gold, jewelry, coins and other valuables with confidence. Accurate, easy to use and nondestructive — know the purity and composition of gold and other precious metals in seconds.</p>
             <div class="btns">
                 <a class="btn btn-fill" href="#" id="heroContact"><i class="fa-solid fa-envelope"></i> Get a Quote</a>
-                <a class="btn btn-line" href="https://wa.me/917240713574" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                <a class="btn btn-line" href="https://wa.me/912613178288" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
             </div>
         </div>
         <div class="hero-img">
@@ -496,7 +496,7 @@ section.alt{background:linear-gradient(180deg,#fff,#fffafa)}
     </div>
 </div>
 
-<a href="https://wa.me/917240713574" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+<a href="https://wa.me/912613178288" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
 </a>
 

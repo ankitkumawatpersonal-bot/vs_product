@@ -527,7 +527,7 @@
                 display: flex;
             }.product-menu:hover .product-popup,
             .product-menu:hover .product-popup1,
-            .product-menu:hover .product-popup2
+            .product-menu:hover .product-popup2,
             .product-menu:hover .product-popup3 {
                 opacity: 1;
                 visibility: visible;
@@ -737,7 +737,7 @@
     color: #fff;
     background:
       linear-gradient(90deg, #111 5%, rgba(0,0,0,.85) 40%, rgba(0,0,0,.15)),
-      url("lite1.png") center/cover no-repeat;
+      url("electro-polish.png") center/cover no-repeat;
 }.hero-content {
     max-width: 620px;
 }.hero-content span {
@@ -1038,9 +1038,9 @@
 .product-popup2 a:hover,
 .product-popup3 a:hover,
 .product-popup a.active,
-.product-popup1 a:active,
-.product-popup2 a:active,
-.product-popup3 a:active{
+.product-popup1 a.active,
+.product-popup2 a.active,
+.product-popup3 a.active{
     background: #9b0101;
     color: #fff;
 }
@@ -1283,7 +1283,7 @@
                     <div class="product-popup2">
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
-                        <a href="/microscope"> Microscope </a>
+                        <!-- <a href="/microscope"> Microscope </a> -->
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
                 </div>
@@ -1328,7 +1328,7 @@
 
     <div>
         <img
-        src="lite1.png"
+        src="electro-polish.png"
         alt="Professional Jewellery Vacuum Casting Machine"
         loading="lazy">
     </div>
@@ -1976,7 +1976,7 @@
         });
 </script>
 
-    <a href="https://wa.me/917240713574"
+    <a href="https://wa.me/912613178288"
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"

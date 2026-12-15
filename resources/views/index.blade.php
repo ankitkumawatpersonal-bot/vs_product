@@ -2791,7 +2791,7 @@
                     <div class="product-popup2">
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
-                        <a href="/microscope"> Microscope </a>
+                        <!-- <a href="/microscope"> Microscope </a> -->
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
                 </div>
@@ -2952,7 +2952,7 @@
 
                         <img
                             class="legor"
-                            src="{{ asset('lite1.png') }}"
+                            src="{{ asset('electro-polish.png') }}"
                             alt="SRS Spin Grinder"
                         >
 
@@ -3122,7 +3122,7 @@
             <div class="box1 product-card">
 
                 <a href="/electro-polish" class="product-image-link">
-                    <img class="product-image lite" src="lite1.png" alt="Electro Polish Machine" id="zoomLite">
+                    <img class="product-image lite" src="electro-polish.png" alt="Electro Polish Machine" id="zoomLite">
                 </a>
 
                 <div class="diem">
@@ -3616,7 +3616,7 @@
 
     </script>
 
-    <a href="https://wa.me/917240713574"
+    <a href="https://wa.me/912613178288"
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"

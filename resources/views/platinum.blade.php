@@ -2732,7 +2732,7 @@
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
                         <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
-                        <a href="/microscope"> Microscope </a>
+                        <!-- <a href="/microscope"> Microscope </a> -->
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
                 </div>
@@ -3396,7 +3396,7 @@
 
     </script>
 
-    <a href="https://wa.me/917240713574"
+    <a href="https://wa.me/912613178288"
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"

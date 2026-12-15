@@ -527,7 +527,7 @@
                 display: flex;
             }.product-menu:hover .product-popup,
             .product-menu:hover .product-popup1,
-            .product-menu:hover .product-popup2
+            .product-menu:hover .product-popup2,
             .product-menu:hover .product-popup3 {
                 opacity: 1;
                 visibility: visible;
@@ -1038,9 +1038,9 @@
 .product-popup2 a:hover,
 .product-popup3 a:hover,
 .product-popup a.active,
-.product-popup1 a:active,
-.product-popup2 a:active,
-.product-popup3 a:active{
+.product-popup1 a.active,
+.product-popup2 a.active,
+.product-popup3 a.active{
     background: #9b0101;
     color: #fff;
 }
@@ -1288,7 +1288,7 @@
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
                         <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
-                        <a href="/microscope"> Microscope </a>
+                        <!-- <a href="/microscope"> Microscope </a> -->
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
                 </div>
@@ -1490,7 +1490,7 @@
 
                 <div class="product-img">
                     <img
-                        src="{{ asset('lite1.png') }}"
+                        src="{{ asset('electro-polish.png') }}"
                         alt="Induction Melting Furnace"
                         loading="lazy">
                 </div>
@@ -1987,7 +1987,7 @@
         });
 </script>
 
-    <a href="https://wa.me/917240713574"
+    <a href="https://wa.me/912613178288"
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"
