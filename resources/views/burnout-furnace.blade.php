@@ -1413,6 +1413,32 @@
         object-fit: contain;
     }
 }
+
+.casting-intro1 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .casting-intro1 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .casting-intro1 img {
+        width: 100%;
+        height: auto;
+        max-height: 480px;
+        object-fit: contain;
+    }
+}
     </style>
 </head>
 <body>
