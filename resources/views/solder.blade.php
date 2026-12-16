@@ -6,33 +6,37 @@
     <title> VS Products</title>
 
     <meta name="description"
-        content="LDTECS provides innovative diamond detection machines, software development, AI and machine learning solutions, 3D printing and engineering services in Surat, Gujarat, India.">
+    content="VS Products offers advanced diamond testing machines, jewellery manufacturing machines, laser soldering machines, 3D printers and innovative jewellery technology solutions in Surat, Gujarat, India.">
 
     <meta name="robots" content="index, follow">
 
-    <meta name="author" content="LDTECS">
+    <meta name="author" content="VS Products">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="canonical" href="https://ldtecs.com/">
+    <link rel="canonical" href="https://vsproducts.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:title"
-        content="LDTECS | Diamond Detection & Technology Solutions">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
+
     <meta property="og:description"
-        content="Explore LDTECS diamond detection technology, software development, AI solutions and engineering services.">
-    <meta property="og:url" content="https://ldtecs.com/">
-    <meta property="og:site_name" content="LDTECS">
+        content="Explore VS Products' advanced diamond testing machines, jewellery manufacturing equipment, laser soldering machines and innovative jewellery technology solutions.">
+
+    <meta property="og:url" content="https://vsproducts.com/">
+    <meta property="og:site_name" content="VS Products">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title"
-        content="LDTECS | Diamond Detection & Technology Solutions">
-    <meta name="twitter:description"
-        content="Innovative diamond detection and technology solutions by LDTECS.">
-    <link rel="icon" type="image/png" href="/logo1.png?v=15">
-    <link rel="shortcut icon" href="/logo1.png?v=15">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
 
+    <meta name="twitter:description"
+        content="Advanced diamond testing machines and jewellery manufacturing solutions by VS Products.">
+
+    <link rel="icon" type="image/png" href="/logo1.png">
+    <link rel="shortcut icon" href="/logo.webp">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <style>
         :root {
             --bg-1: #C0C4C4;
@@ -1964,7 +1968,6 @@
     </style>
 </head>
 <body>
-    <div class="page1">
         
         <header class="header">
             <div class="logo">
@@ -2187,8 +2190,6 @@
                 </div>
             </div>
         </section>
-    </div>
-
 
     <div class="contact-overlay" id="contactPopup">
         <div class="contact-box">

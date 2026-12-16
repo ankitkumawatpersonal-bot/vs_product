@@ -6,7 +6,7 @@
     <title>VS Products | Jewellery Machinery & Equipment</title>
 
     <meta name="description"
-        content="Explore VS Products jewellery machinery, including filing, electro polishing, burnout furnace and ultrasonic cleaning equipment in Surat, Gujarat, India.">
+    content="VS Products offers advanced diamond testing machines, jewellery manufacturing machines, laser soldering machines, 3D printers and innovative jewellery technology solutions in Surat, Gujarat, India.">
 
     <meta name="robots" content="index, follow">
 
@@ -14,23 +14,29 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <link rel="canonical" href="https://vsproducts.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:title"
-        content="VS Products | Jewellery Machinery & Equipment">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
+
     <meta property="og:description"
-        content="Explore professional jewellery machinery and equipment from VS Products.">
+        content="Explore VS Products' advanced diamond testing machines, jewellery manufacturing equipment, laser soldering machines and innovative jewellery technology solutions.">
+
+    <meta property="og:url" content="https://vsproducts.com/">
     <meta property="og:site_name" content="VS Products">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title"
-        content="VS Products | Jewellery Machinery & Equipment">
-    <meta name="twitter:description"
-        content="Professional jewellery machinery and equipment by VS Products.">
-    <link rel="icon" type="image/png" href="/logo1.png?v=15">
-    <link rel="shortcut icon" href="/logo1.png?v=15">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
 
+    <meta name="twitter:description"
+        content="Advanced diamond testing machines and jewellery manufacturing solutions by VS Products.">
+
+    <link rel="icon" type="image/png" href="/logo1.png">
+    <link rel="shortcut icon" href="/logo.webp">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <style>
 :root {
     --bg-1: #C0C4C4;

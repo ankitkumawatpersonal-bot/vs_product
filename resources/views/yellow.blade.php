@@ -6,33 +6,37 @@
     <title> VS Products</title>
 
     <meta name="description"
-        content="LDTECS provides innovative diamond detection machines, software development, AI and machine learning solutions, 3D printing and engineering services in Surat, Gujarat, India.">
+    content="VS Products offers advanced diamond testing machines, jewellery manufacturing machines, laser soldering machines, 3D printers and innovative jewellery technology solutions in Surat, Gujarat, India.">
 
     <meta name="robots" content="index, follow">
 
-    <meta name="author" content="LDTECS">
+    <meta name="author" content="VS Products">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="canonical" href="https://ldtecs.com/">
+    <link rel="canonical" href="https://vsproducts.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:title"
-        content="LDTECS | Diamond Detection & Technology Solutions">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
+
     <meta property="og:description"
-        content="Explore LDTECS diamond detection technology, software development, AI solutions and engineering services.">
-    <meta property="og:url" content="https://ldtecs.com/">
-    <meta property="og:site_name" content="LDTECS">
+        content="Explore VS Products' advanced diamond testing machines, jewellery manufacturing equipment, laser soldering machines and innovative jewellery technology solutions.">
+
+    <meta property="og:url" content="https://vsproducts.com/">
+    <meta property="og:site_name" content="VS Products">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title"
-        content="LDTECS | Diamond Detection & Technology Solutions">
-    <meta name="twitter:description"
-        content="Innovative diamond detection and technology solutions by LDTECS.">
-    <link rel="icon" type="image/png" href="/logo1.png?v=15">
-    <link rel="shortcut icon" href="/logo1.png?v=15">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
 
+    <meta name="twitter:description"
+        content="Advanced diamond testing machines and jewellery manufacturing solutions by VS Products.">
+
+    <link rel="icon" type="image/png" href="/logo1.png">
+    <link rel="shortcut icon" href="/logo.webp">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <style>
         :root {
             --bg-1: #C0C4C4;
@@ -1918,206 +1922,203 @@
     </style>
 </head>
 <body>
-    <div class="page1">
-        
-        <header class="header">
-            <div class="logo">
-                <img class="img" src="logo1.png" alt="logo" onerror="this.style.background='var(--text)'">
-            </div>
+    <header class="header">
+        <div class="logo">
+            <img class="img" src="logo1.png" alt="logo" onerror="this.style.background='var(--text)'">
+        </div>
 
-            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-            <nav class="navbar" id="navbar">
-                <a href="/" >Home</a> 
-                <div class="product-menu">
-                    <a href="#alloys" class="product-link active">
-                        Alloys <i class="fa-solid fa-chevron-down"></i>
-                    </a>
-
-                    <div class="product-popup">
-                        <a href="/yellow" class="active"> Yellow Alloys </a>
-                        <a href="/pink"> Pink Alloys </a>
-                        <a href="/white"> White Alloys </a>
-                        <a href="/silver"> Silver Alloys </a>
-                        <a href="/platinum"> Platinum Alloys </a>
-                        <a href="/solder"> Solder Alloys </a>
-                    </div>
-                </div>
-                <div class="product-menu">
-                    <a href="#equipment" class="product-link"> Equipment<i class="fa-solid fa-chevron-down"></i></a>
-                    <div class="product-popup1">
-                        <a href="/burnout-furnace"> Burnout Furnace</a>
-                        <a href="/casting-equipment"> Casting Machine</a>
-                        <a href="/master-blasting"> Master Blasting</a>
-                        <a href="/electro-polish"> Electro Polish </a>
-                        <a href="/rhodium-machine"> Rhodium Machine </a>
-                        <a href="/laser-welding-machine"> Laser Welding Machine </a>
-                        <a href="/powder-investment-machine"> Powder Investment Machine </a>                        
-                    </div>
-                </div>
-
-                <div class="product-menu">
-                    <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
-                    <div class="product-popup2">
-                        <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
-                        <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
-                        <a href="/plating-solution"> Plating Solution </a>
-                        <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
-                        <!-- <a href="/microscope"> Microscope </a> -->
-                        <a href="/micro-motor"> Micro Motor </a>
-                    </div>
-                </div>
-                
-                <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
-                <a href="/gold-testing-machine"> Gold Testing Machine </a>
-                <div class="product-menu">
-                    <a href="#cansumables" class="product-link">
-                        About <i class="fa-solid fa-chevron-down"></i>
-                    </a>
-                    <div class="product-popup3">
-                        <a href="/about-us"> About Us </a>
-                        <a class="contact-btn" id="openContact">Contact Us</a>
-                    </div>
-                </div>
-            </nav>
-            
-        </header>
-
-        <section class="yellow-hero">
-
-            <!-- Product Image -->
-            <div class="yellow-image">
-                <img src="{{ asset('legor yellow.png') }}"
-                    alt="LEGOR Yellow Gold Alloys">
-            </div>
-
-            <!-- Product Content -->
-            <div class="yellow-content">
-
-                <!-- <div class="legor-logo">
-                    LEGOR<sup style="font-size:18px;">®</sup>
-                    <span>alloys</span>
-                </div> -->
-
-                <!-- <hr class="yellow-divider"> -->
-
-                <h1 class="yellow-title">Yellow Alloys</h1>
-
-                <h2 class="yellow-subtitle">
-                    Superior Quality for Brilliant Results
-                </h2>
-
-                <p class="yellow-description">
-                    LEGOR Yellow Alloys are developed for jewellery
-                    manufacturers seeking consistent colour, reliable
-                    processing and excellent manufacturing performance.
-                </p>
-
-                <!-- Features -->
-                <div class="yellow-features">
-
-                    <div class="feature">
-                        <div class="feature-icon">♢</div>
-                        <p>Brilliant<br>Yellow Colour</p>
-                    </div>
-
-                    <div class="feature">
-                        <div class="feature-icon">✓</div>
-                        <p>Reliable<br>Performance</p>
-                    </div>
-
-                    <div class="feature">
-                        <div class="feature-icon">♨</div>
-                        <p>Excellent<br>Processing</p>
-                    </div>
-
-                    <div class="feature">
-                        <div class="feature-icon">∞</div>
-                        <p>Versatile<br>Applications</p>
-                    </div>
-
-                </div>
-
-                <!-- Product Details -->
-                <div class="details-title">Product Details</div>
-
-                <table class="details-table">
-                    <tr>
-                        <td>Brand</td>
-                        <td>LEGOR</td>
-                    </tr>
-                    <tr>
-                        <td>Product</td>
-                        <td>Yellow Alloys</td>
-                    </tr>
-                    <tr>
-                        <td>Product Line</td>
-                        <td>Gold Line</td>
-                    </tr>
-                    <tr>
-                        <td>Colour</td> 
-                        <td>Yellow Gold</td>
-                    </tr>
-                    <tr>
-                        <td>Applications</td>
-                        <td>Jewellery Casting & Working</td>
-                    </tr>
-                </table>
-
-                <a href="#" class="yellow-cta" id="enquireNow">
-                    Enquire Now →
+        <nav class="navbar" id="navbar">
+            <a href="/" >Home</a> 
+            <div class="product-menu">
+                <a href="#alloys" class="product-link active">
+                    Alloys <i class="fa-solid fa-chevron-down"></i>
                 </a>
 
+                <div class="product-popup">
+                    <a href="/yellow" class="active"> Yellow Alloys </a>
+                    <a href="/pink"> Pink Alloys </a>
+                    <a href="/white"> White Alloys </a>
+                    <a href="/silver"> Silver Alloys </a>
+                    <a href="/platinum"> Platinum Alloys </a>
+                    <a href="/solder"> Solder Alloys </a>
+                </div>
             </div>
-
-        </section>
-
-        <section class="higher-yellow">
-            <div class="casting">
-                <h1 class="higher-karatage"> Higher Karatage </h1>
-                <div class="higher-para">
-                    <li> BH202YC (22KT RICH YELLOW) </li>
-                    <li> BH041YU (18-22KT YELLOW) </li>
-                    <li> BH079YC (18KT YELLOW) </li>
-                    <li> BH335YC (18KT YELLOW) </li>
-                    <li> A101 (18KT YELLOW) </li>
-                    <li> SCA4 (18-22KT PINK YELLOW) </li>
-                    <li> C183N3 (18KT RICH YELLOW) </li>
-                    <li> C183NL (18KT NATURAL YELLOW) </li>
-                    <li> YN83C (18KT RICH YELLOW) </li>
-                    <li> YN82D (18KT PALE YELLOW) </li>
-                    <li> YA22WT (22KT HARD YELLOW) </li>
-                    <li> BH041YU (18KT RICH YELLOW/SOLID CHAIN) </li>
-                    <li> BH042YW (22KT RICH YELLOW/SOLID CHAIN) </li>
-                    <li> YA22WT (22KT RICH YELLOW/BANGLE) </li>
-                    <li> SM1 (18KT RICH YELLOW/HOLLOW CHAIN) </li>
-                    <li> SM2 (18KT RICH YELLOW/BANGLE) </li>
-                    <li> B183N (18KT RICH YELLOW/HOLLOW CHAIN) </li>
+            <div class="product-menu">
+                <a href="#equipment" class="product-link"> Equipment<i class="fa-solid fa-chevron-down"></i></a>
+                <div class="product-popup1">
+                    <a href="/burnout-furnace"> Burnout Furnace</a>
+                    <a href="/casting-equipment"> Casting Machine</a>
+                    <a href="/master-blasting"> Master Blasting</a>
+                    <a href="/electro-polish"> Electro Polish </a>
+                    <a href="/rhodium-machine"> Rhodium Machine </a>
+                    <a href="/laser-welding-machine"> Laser Welding Machine </a>
+                    <a href="/powder-investment-machine"> Powder Investment Machine </a>                        
                 </div>
             </div>
 
-        </section>
-
-        <section class="lower-yellow">
-            <div class="casting">
-                <h1 class="higher-karatage"> Lower Karatage </h1>
-                <div class="higher-para">
-                    <li> BH057YC (9-14KT YELLOW) </li>
-                    <li> A101 (9-14KT RICH YELLOW)  </li>
-                    <li> A202 (9-14KT RICH YELLOW) </li>
-                    <li> SCA5 (9-14KT GREEN YELLOW) </li>
-                    <li> Y143W (9-14KT RICH YELLOW/HOLLOW CHAIN) </li>
-                    <li> SM5 (9-14KT RICH YELLOW/BANGLE) </li>
-                    <li> Y145TL (9-14KT RICH YELLOW/SOLID CHAIN) </li>
+            <div class="product-menu">
+                <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
+                <div class="product-popup2">
+                    <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
+                    <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
+                    <a href="/plating-solution"> Plating Solution </a>
+                    <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
+                    <!-- <a href="/microscope"> Microscope </a> -->
+                    <a href="/micro-motor"> Micro Motor </a>
                 </div>
             </div>
+            
+            <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
+            <a href="/gold-testing-machine"> Gold Testing Machine </a>
+            <div class="product-menu">
+                <a href="#cansumables" class="product-link">
+                    About <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="product-popup3">
+                    <a href="/about-us"> About Us </a>
+                    <a class="contact-btn" id="openContact">Contact Us</a>
+                </div>
+            </div>
+        </nav>
+        
+    </header>
 
-        </section>
-    </div>
+    <section class="yellow-hero">
+
+        <!-- Product Image -->
+        <div class="yellow-image">
+            <img src="{{ asset('legor yellow.png') }}"
+                alt="LEGOR Yellow Gold Alloys">
+        </div>
+
+        <!-- Product Content -->
+        <div class="yellow-content">
+
+            <!-- <div class="legor-logo">
+                LEGOR<sup style="font-size:18px;">®</sup>
+                <span>alloys</span>
+            </div> -->
+
+            <!-- <hr class="yellow-divider"> -->
+
+            <h1 class="yellow-title">Yellow Alloys</h1>
+
+            <h2 class="yellow-subtitle">
+                Superior Quality for Brilliant Results
+            </h2>
+
+            <p class="yellow-description">
+                LEGOR Yellow Alloys are developed for jewellery
+                manufacturers seeking consistent colour, reliable
+                processing and excellent manufacturing performance.
+            </p>
+
+            <!-- Features -->
+            <div class="yellow-features">
+
+                <div class="feature">
+                    <div class="feature-icon">♢</div>
+                    <p>Brilliant<br>Yellow Colour</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <p>Reliable<br>Performance</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">♨</div>
+                    <p>Excellent<br>Processing</p>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">∞</div>
+                    <p>Versatile<br>Applications</p>
+                </div>
+
+            </div>
+
+            <!-- Product Details -->
+            <div class="details-title">Product Details</div>
+
+            <table class="details-table">
+                <tr>
+                    <td>Brand</td>
+                    <td>LEGOR</td>
+                </tr>
+                <tr>
+                    <td>Product</td>
+                    <td>Yellow Alloys</td>
+                </tr>
+                <tr>
+                    <td>Product Line</td>
+                    <td>Gold Line</td>
+                </tr>
+                <tr>
+                    <td>Colour</td> 
+                    <td>Yellow Gold</td>
+                </tr>
+                <tr>
+                    <td>Applications</td>
+                    <td>Jewellery Casting & Working</td>
+                </tr>
+            </table>
+
+            <a href="#" class="yellow-cta" id="enquireNow">
+                Enquire Now →
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="higher-yellow">
+        <div class="casting">
+            <h1 class="higher-karatage"> Higher Karatage </h1>
+            <div class="higher-para">
+                <li> BH202YC (22KT RICH YELLOW) </li>
+                <li> BH041YU (18-22KT YELLOW) </li>
+                <li> BH079YC (18KT YELLOW) </li>
+                <li> BH335YC (18KT YELLOW) </li>
+                <li> A101 (18KT YELLOW) </li>
+                <li> SCA4 (18-22KT PINK YELLOW) </li>
+                <li> C183N3 (18KT RICH YELLOW) </li>
+                <li> C183NL (18KT NATURAL YELLOW) </li>
+                <li> YN83C (18KT RICH YELLOW) </li>
+                <li> YN82D (18KT PALE YELLOW) </li>
+                <li> YA22WT (22KT HARD YELLOW) </li>
+                <li> BH041YU (18KT RICH YELLOW/SOLID CHAIN) </li>
+                <li> BH042YW (22KT RICH YELLOW/SOLID CHAIN) </li>
+                <li> YA22WT (22KT RICH YELLOW/BANGLE) </li>
+                <li> SM1 (18KT RICH YELLOW/HOLLOW CHAIN) </li>
+                <li> SM2 (18KT RICH YELLOW/BANGLE) </li>
+                <li> B183N (18KT RICH YELLOW/HOLLOW CHAIN) </li>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="lower-yellow">
+        <div class="casting">
+            <h1 class="higher-karatage"> Lower Karatage </h1>
+            <div class="higher-para">
+                <li> BH057YC (9-14KT YELLOW) </li>
+                <li> A101 (9-14KT RICH YELLOW)  </li>
+                <li> A202 (9-14KT RICH YELLOW) </li>
+                <li> SCA5 (9-14KT GREEN YELLOW) </li>
+                <li> Y143W (9-14KT RICH YELLOW/HOLLOW CHAIN) </li>
+                <li> SM5 (9-14KT RICH YELLOW/BANGLE) </li>
+                <li> Y145TL (9-14KT RICH YELLOW/SOLID CHAIN) </li>
+            </div>
+        </div>
+
+    </section>
 
     <div class="contact-overlay" id="contactPopup">
         <div class="contact-box">

@@ -6,33 +6,37 @@
     <title> VS Products</title>
 
     <meta name="description"
-        content="LDTECS provides innovative diamond detection machines, software development, AI and machine learning solutions, 3D printing and engineering services in Surat, Gujarat, India.">
+    content="VS Products offers advanced diamond testing machines, jewellery manufacturing machines, laser soldering machines, 3D printers and innovative jewellery technology solutions in Surat, Gujarat, India.">
 
     <meta name="robots" content="index, follow">
 
-    <meta name="author" content="LDTECS">
+    <meta name="author" content="VS Products">
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="canonical" href="https://ldtecs.com/">
+    <link rel="canonical" href="https://vsproducts.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:title"
-        content="LDTECS | Diamond Detection & Technology Solutions">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
+
     <meta property="og:description"
-        content="Explore LDTECS diamond detection technology, software development, AI solutions and engineering services.">
-    <meta property="og:url" content="https://ldtecs.com/">
-    <meta property="og:site_name" content="LDTECS">
+        content="Explore VS Products' advanced diamond testing machines, jewellery manufacturing equipment, laser soldering machines and innovative jewellery technology solutions.">
+
+    <meta property="og:url" content="https://vsproducts.com/">
+    <meta property="og:site_name" content="VS Products">
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title"
-        content="LDTECS | Diamond Detection & Technology Solutions">
-    <meta name="twitter:description"
-        content="Innovative diamond detection and technology solutions by LDTECS.">
-    <link rel="icon" type="image/png" href="/logo1.png?v=15">
-    <link rel="shortcut icon" href="/logo1.png?v=15">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+        content="VS Products | Diamond Testing & Jewellery Machinery">
 
+    <meta name="twitter:description"
+        content="Advanced diamond testing machines and jewellery manufacturing solutions by VS Products.">
+
+    <link rel="icon" type="image/png" href="/logo1.png">
+    <link rel="shortcut icon" href="/logo.webp">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     <style>
         :root {
             --bg-1: #C0C4C4;
@@ -1918,279 +1922,198 @@
     </style>
 </head>
 <body>
-    <div class="page1">
         
-        <header class="header">
-            <div class="logo">
-                <img class="img" src="logo1.png" alt="logo" onerror="this.style.background='var(--text)'">
-            </div>
+    <header class="header">
+        <div class="logo">
+            <img class="img" src="logo1.png" alt="logo" onerror="this.style.background='var(--text)'">
+        </div>
 
-            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-            <nav class="navbar" id="navbar">
-                <a href="/" >Home</a> 
-                <div class="product-menu">
-                    <a href="#alloys" class="product-link active">
-                        Alloys <i class="fa-solid fa-chevron-down"></i>
-                    </a>
-
-                    <div class="product-popup">
-                        <a href="/yellow"> Yellow Alloys </a>
-                        <a href="/pink" class="active"> Pink Alloys </a>
-                        <a href="/white"> White Alloys </a>
-                        <a href="/silver"> Silver Alloys </a>
-                        <a href="/platinum"> Platinum Alloys </a>
-                        <a href="/solder"> Solder Alloys </a>
-                    </div>
-                </div>
-                <div class="product-menu">
-                    <a href="#equipment" class="product-link"> Equipment<i class="fa-solid fa-chevron-down"></i></a>
-                    <div class="product-popup1">
-                        <a href="/burnout-furnace"> Burnout Furnace</a>
-                        <a href="/casting-equipment"> Casting Machine</a>
-                        <a href="/master-blasting"> Master Blasting</a>
-                        <a href="/electro-polish"> Electro Polish </a>
-                        <a href="/rhodium-machine"> Rhodium Machine </a>
-                        <a href="/laser-welding-machine"> Laser Welding Machine </a>
-                        <a href="/powder-investment-machine"> Powder Investment Machine </a>                        
-                    </div>
-                </div>
-
-                <div class="product-menu">
-                    <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
-                    <div class="product-popup2">
-                        <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
-                        <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
-                        <a href="/plating-solution"> Plating Solution </a>
-                        <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
-                        <!-- <a href="/microscope"> Microscope </a> -->
-                        <a href="/micro-motor"> Micro Motor </a>
-                    </div>
-                </div>
-                
-                <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
-                <a href="/gold-testing-machine"> Gold Testing Machine </a>
-                <div class="product-menu">
-                   <a href="#cansumables" class="product-link">
-                        About <i class="fa-solid fa-chevron-down"></i>
-                    </a>
-                    <div class="product-popup3">
-                        <a href="/about-us"> About Us </a>
-                        <a class="contact-btn" id="openContact">Contact Us</a>
-                    </div>
-                </div>
-            </nav>
-            
-        </header>
-
-        <section class="yellow-hero">
-
-            <!-- Product Image -->
-            <div class="yellow-image">
-                <img src="{{ asset('legor pink.png') }}"
-                    alt="LEGOR Pink Gold Alloys">
-            </div>
-
-            <!-- Product Content -->
-            <div class="yellow-content">
-
-                <!-- <div class="legor-logo">
-                    LEGOR<sup style="font-size:18px;">®</sup>
-                    <span>alloys</span>
-                </div> -->
-
-                <!-- <hr class="yellow-divider"> -->
-
-                <h1 class="yellow-title">Pink Alloys</h1>
-
-                <h2 class="yellow-subtitle">
-                    Superior Quality for Brilliant Results
-                </h2>
-
-                <p class="yellow-description">
-                    LEGOR Pink Alloys are developed for jewellery
-                    manufacturers seeking consistent colour, reliable
-                    processing and excellent manufacturing performance.
-                </p>
-
-                <!-- Features -->
-                <div class="yellow-features">
-
-                    <div class="feature">
-                        <div class="feature-icon">♢</div>
-                        <p>Brilliant<br>Pink Colour</p>
-                    </div>
-
-                    <div class="feature">
-                        <div class="feature-icon">✓</div>
-                        <p>Reliable<br>Performance</p>
-                    </div>
-
-                    <div class="feature">
-                        <div class="feature-icon">♨</div>
-                        <p>Excellent<br>Processing</p>
-                    </div>
-
-                    <div class="feature">
-                        <div class="feature-icon">∞</div>
-                        <p>Versatile<br>Applications</p>
-                    </div>
-
-                </div>
-
-                <!-- Product Details -->
-                <div class="details-title">Product Details</div>
-
-                <table class="details-table">
-                    <tr>
-                        <td>Brand</td>
-                        <td>LEGOR</td>
-                    </tr>
-                    <tr>
-                        <td>Product</td>
-                        <td>Pink Alloys</td>
-                    </tr>
-                    <tr>
-                        <td>Product Line</td>
-                        <td>Gold Line</td>
-                    </tr>
-                    <tr>
-                        <td>Colour</td> 
-                        <td>Pink Gold</td>
-                    </tr>
-                    <tr>
-                        <td>Applications</td>
-                        <td>Jewellery Casting & Working</td>
-                    </tr>
-                </table>
-
-                <a href="#" class="yellow-cta" id="enquireNow">
-                    Enquire Now →
+        <nav class="navbar" id="navbar">
+            <a href="/" >Home</a> 
+            <div class="product-menu">
+                <a href="#alloys" class="product-link active">
+                    Alloys <i class="fa-solid fa-chevron-down"></i>
                 </a>
 
-            </div>
-
-        </section>
-
-        <section class="higher-yellow">
-            <div class="casting">
-                <h1 class="higher-karatage"> Higher Karatage </h1>
-                <div class="higher-para">
-                    <li> BH031RU (18KT ROSE) </li>
-                    <li> BH103RU (18KT ROSE) </li>
-                    <li> BH102RU (18KT ROSE) </li>
-                    <li> BH111RC (18KT PINK) </li>
-                    <li> OR440D (18KT ROSE) </li>
-                    <li> ANTARES-10 (18KT ROSE) </li>
-                    <li> OR133 (18KT PINK) </li>
-                    <li> C145N (18KT PINK) </li>
-                    <li> BH031RU (18KT ROSE/HOLLOW CHAIN) </li>
-                    <li> BH102RU (18KT ROSE/SOLID CHAIN) </li>
-                    <li> ANTARES-10 (18KT ROSE/SOLID CHAIN)  </li>
-                    <li> OR133 (18KT PINK/SOLID CHAIN) </li>
+                <div class="product-popup">
+                    <a href="/yellow"> Yellow Alloys </a>
+                    <a href="/pink" class="active"> Pink Alloys </a>
+                    <a href="/white"> White Alloys </a>
+                    <a href="/silver"> Silver Alloys </a>
+                    <a href="/platinum"> Platinum Alloys </a>
+                    <a href="/solder"> Solder Alloys </a>
                 </div>
             </div>
-
-        </section>
-
-        <section class="lower-yellow">
-            <div class="casting">
-                <h1 class="higher-karatage"> Lower Karatage </h1>
-                <div class="higher-para">
-                    <li> BH117RC (9-14KT RED) </li>
-                    <li> BH112RC (9-14KT PINK)  </li>
-                    <li> ANTARES-02 (9-14KT ROSE) </li>
-                    <li> SC145N (9-14 KT PINK) </li>
-                    <li> OR129WE (9-14KT PINK/HOLLOW CHAIN) </li>
-                    <li> OR133 (9-14KT ROSE/SOLID CHAIN) </li>
+            <div class="product-menu">
+                <a href="#equipment" class="product-link"> Equipment<i class="fa-solid fa-chevron-down"></i></a>
+                <div class="product-popup1">
+                    <a href="/burnout-furnace"> Burnout Furnace</a>
+                    <a href="/casting-equipment"> Casting Machine</a>
+                    <a href="/master-blasting"> Master Blasting</a>
+                    <a href="/electro-polish"> Electro Polish </a>
+                    <a href="/rhodium-machine"> Rhodium Machine </a>
+                    <a href="/laser-welding-machine"> Laser Welding Machine </a>
+                    <a href="/powder-investment-machine"> Powder Investment Machine </a>                        
                 </div>
             </div>
 
-        </section>
+            <div class="product-menu">
+                <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
+                <div class="product-popup2">
+                    <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
+                    <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
+                    <a href="/plating-solution"> Plating Solution </a>
+                    <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
+                    <!-- <a href="/microscope"> Microscope </a> -->
+                    <a href="/micro-motor"> Micro Motor </a>
+                </div>
+            </div>
+            
+            <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
+            <a href="/gold-testing-machine"> Gold Testing Machine </a>
+            <div class="product-menu">
+                <a href="#cansumables" class="product-link">
+                    About <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="product-popup3">
+                    <a href="/about-us"> About Us </a>
+                    <a class="contact-btn" id="openContact">Contact Us</a>
+                </div>
+            </div>
+        </nav>
+        
+    </header>
 
+    <section class="yellow-hero">
 
+        <!-- Product Image -->
+        <div class="yellow-image">
+            <img src="{{ asset('legor pink.png') }}"
+                alt="LEGOR Pink Gold Alloys">
+        </div>
 
-        <!-- <section class="hero-slider">
+        <!-- Product Content -->
+        <div class="yellow-content">
 
-            <div class="slides">
+            <!-- <div class="legor-logo">
+                LEGOR<sup style="font-size:18px;">®</sup>
+                <span>alloys</span>
+            </div> -->
 
-                <div class="slide active">
-                    <div class="slide-content">
-                        <h1>Welcome To</h1>
-                        <h2>VS PRODUCT</h2>
-                        <p>Innovation • Quality • Technology</p>
-                        <a href="/about" class="slider-btn">Explore More</a>
-                    </div>
+            <!-- <hr class="yellow-divider"> -->
+
+            <h1 class="yellow-title">Pink Alloys</h1>
+
+            <h2 class="yellow-subtitle">
+                Superior Quality for Brilliant Results
+            </h2>
+
+            <p class="yellow-description">
+                LEGOR Pink Alloys are developed for jewellery
+                manufacturers seeking consistent colour, reliable
+                processing and excellent manufacturing performance.
+            </p>
+
+            <!-- Features -->
+            <div class="yellow-features">
+
+                <div class="feature">
+                    <div class="feature-icon">♢</div>
+                    <p>Brilliant<br>Pink Colour</p>
                 </div>
 
-                <div class="slide">
-                    <div class="slide-content1">
-                        <img class="legor" src="legor1.png" Alt="Legor Alloys">
-                        <div class="alloy">
-                            <h1>Legor Alloys</h1>
-                            <h2>Advanced Alloys Solutions</h2>
-                            <p>Powering Precision and Innovation in Jewellery Manufacturing</p>
-                            <a href="/jewellery" class="slide-btn1">Our Products</a>
-                        </div>
-                    </div>
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <p>Reliable<br>Performance</p>
                 </div>
 
-                <div class="slide">
-                    <div class="slide-content1">
-                        <img class="legor" src="powder.png" Alt="Powder Investment Machine">
-                        <div class="alloy">
-                            <h1> Powder Investment Machine </h1>
-                            <h2> Powerful Vacuum System </h2>
-                            <p> Consistent Mix. Stronger Moduls. Better Castings.</p>
-                            <a href="/jewellery" class="slide-btn2">Our Products</a>
-                        </div>
-                    </div>
+                <div class="feature">
+                    <div class="feature-icon">♨</div>
+                    <p>Excellent<br>Processing</p>
                 </div>
 
-                <div class="slide">
-                    <div class="slide-content1">
-                        <img class="legor" src="burnout.png" Alt="Burnout Furnace">
-                        <div class="alloy">
-                            <h1> Burnout Furnace </h1>
-                            <h2> Precision Heat Technology </h2>
-                            <p> Reliable Heating Solutions for Precision Jewellery Manufacturing</p>
-                            <a href="/jewellery" class="slide-btn1">Our Products</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="slide">
-                    <div class="slide-content1">
-                        <img class="legor" src="legor2.png" Alt="Rhodium">
-                        <div class="alloy">
-                            <h1> Rhodium Plating Solutions </h1>
-                            <h2> Brilliant Shine. Lasting Protection. </h2>
-                            <p> Premium Rhodium Plating Solutions for a Brilliant, Durable and Long-Lasting Jewellery Finish.</p>
-                            <a href="/jewellery" class="slide-btn2">Our Products</a>
-                        </div>
-                    </div>
+                <div class="feature">
+                    <div class="feature-icon">∞</div>
+                    <p>Versatile<br>Applications</p>
                 </div>
 
             </div>
 
-            <button class="slider-arrow prev" onclick="changeSlide(-1)">&#10094;</button>
-            <button class="slider-arrow next" onclick="changeSlide(1)">&#10095;</button>
+            <!-- Product Details -->
+            <div class="details-title">Product Details</div>
 
-            <div class="slider-dots">
-                <span class="dot active" onclick="currentSlide(0)"></span>
-                <span class="dot" onclick="currentSlide(1)"></span>
-                <span class="dot" onclick="currentSlide(2)"></span>
-                <span class="dot" onclick="currentSlide(3)"></span>
-                <span class="dot" onclick="currentSlide(4)"></span>
-                
+            <table class="details-table">
+                <tr>
+                    <td>Brand</td>
+                    <td>LEGOR</td>
+                </tr>
+                <tr>
+                    <td>Product</td>
+                    <td>Pink Alloys</td>
+                </tr>
+                <tr>
+                    <td>Product Line</td>
+                    <td>Gold Line</td>
+                </tr>
+                <tr>
+                    <td>Colour</td> 
+                    <td>Pink Gold</td>
+                </tr>
+                <tr>
+                    <td>Applications</td>
+                    <td>Jewellery Casting & Working</td>
+                </tr>
+            </table>
+
+            <a href="#" class="yellow-cta" id="enquireNow">
+                Enquire Now →
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="higher-yellow">
+        <div class="casting">
+            <h1 class="higher-karatage"> Higher Karatage </h1>
+            <div class="higher-para">
+                <li> BH031RU (18KT ROSE) </li>
+                <li> BH103RU (18KT ROSE) </li>
+                <li> BH102RU (18KT ROSE) </li>
+                <li> BH111RC (18KT PINK) </li>
+                <li> OR440D (18KT ROSE) </li>
+                <li> ANTARES-10 (18KT ROSE) </li>
+                <li> OR133 (18KT PINK) </li>
+                <li> C145N (18KT PINK) </li>
+                <li> BH031RU (18KT ROSE/HOLLOW CHAIN) </li>
+                <li> BH102RU (18KT ROSE/SOLID CHAIN) </li>
+                <li> ANTARES-10 (18KT ROSE/SOLID CHAIN)  </li>
+                <li> OR133 (18KT PINK/SOLID CHAIN) </li>
             </div>
+        </div>
 
-        </section> -->
-    </div>
+    </section>
+
+    <section class="lower-yellow">
+        <div class="casting">
+            <h1 class="higher-karatage"> Lower Karatage </h1>
+            <div class="higher-para">
+                <li> BH117RC (9-14KT RED) </li>
+                <li> BH112RC (9-14KT PINK)  </li>
+                <li> ANTARES-02 (9-14KT ROSE) </li>
+                <li> SC145N (9-14 KT PINK) </li>
+                <li> OR129WE (9-14KT PINK/HOLLOW CHAIN) </li>
+                <li> OR133 (9-14KT ROSE/SOLID CHAIN) </li>
+            </div>
+        </div>
+
+    </section>
 
     <!-- <section class="page2" id="our-products">
 
