@@ -1239,6 +1239,33 @@
     .rhodium-feature-card { min-height: 0; padding: 24px 21px; }
 }
 
+        /* Burnout Furnace Image - Mobile Responsive */
+.casting-intro img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .casting-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .casting-intro img {
+        width: 100%;
+        height: auto;
+        max-height: 480px;
+        object-fit: contain;
+    }
+}
+
     </style>
 </head>
 <body>
@@ -1298,7 +1325,7 @@
                 <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
                 <a href="/gold-testing-machine"> Gold Testing Machine </a>
                 <div class="product-menu">
-                    <a href="#cansumables" class="product-link">
+                    <a href="#about" class="product-link">
                         About <i class="fa-solid fa-chevron-down"></i>
                     </a>
                     <div class="product-popup3">
@@ -1463,11 +1490,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>01 / SURFACE FINISHING</small><br>
+                <small>01 / SURFACE FINISHING</small>
 
                 <a href="{{ url('/electro-polish') }}"
                 class="product-title">
@@ -1498,7 +1525,7 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
@@ -1532,7 +1559,7 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
@@ -1566,11 +1593,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>04 / PRECISION FINISHING</small><br>
+                <small>04 / PRECISION FINISHING</small>
 
                 <a href="{{ url('/centrifugal-casting-machine') }}"
                 class="product-title">
@@ -1600,11 +1627,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>05 / LASER TECHNOLOGY</small><br>
+                <small>05 / LASER TECHNOLOGY</small>
 
                 <a href="{{ url('/laser-welding-machine') }}"
                 class="product-title">
@@ -1633,11 +1660,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>06 / CASTING TECHNOLOGY</small><br>
+                <small>06 / CASTING TECHNOLOGY</small>
 
                 <a href="{{ url('/powder-investment-machine') }}"
                 class="product-title">
