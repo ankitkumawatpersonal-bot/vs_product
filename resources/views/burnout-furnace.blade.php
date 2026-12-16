@@ -896,7 +896,8 @@
             grid-template-columns: 1fr 1fr;
             gap: 60px;
             align-items: center;  
-        }.casting-intro img {
+        }
+        .casting-intro img {
             width: 80%;
             height: 620px;
             object-fit: cover;
@@ -1385,6 +1386,33 @@
         .bf-table tbody tr:hover{background: #e9e3d5 }
         .thead{ background: #c7a15e; color: #fff; }
         .thead th{font-size:14px;}
+
+        /* Burnout Furnace Image - Mobile Responsive */
+.casting-intro img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .casting-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 40px 20px;
+    }
+
+    .casting-intro img {
+        width: 100%;
+        height: auto;
+        max-height: 480px;
+        object-fit: contain;
+    }
+}
     </style>
 </head>
 <body>
