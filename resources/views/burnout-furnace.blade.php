@@ -1034,7 +1034,10 @@
             .casting-products,
             .casting-process {
                 padding: 65px 6%;
-            }.product-grid,
+            }.product-info small{
+                padding-top:50px;
+            }
+            .product-grid,
             .process-grid {
                 grid-template-columns: 1fr;
             }.casting-contact {
@@ -1425,9 +1428,6 @@
         object-fit: contain;
     }
 
-    .product-info small{
-        padding-top:50px;
-    }
     .casting-intro1 {
         grid-template-columns: 1fr;
         gap: 30px;
@@ -1736,7 +1736,7 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
@@ -1771,11 +1771,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>02 / SURFACE FINISHING</small><br>
+                <small>02 / SURFACE FINISHING</small>
 
                 <a href="{{ url('/electro-polish') }}"
                 class="product-title">
@@ -1806,7 +1806,7 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
@@ -1840,11 +1840,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>04 / PRECISION FINISHING</small><br>
+                <small>04 / PRECISION FINISHING</small>
 
                 <a href="{{ url('/centrifugal-casting-machine') }}"
                 class="product-title">
@@ -1874,11 +1874,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>05 / LASER TECHNOLOGY</small><br>
+                <small>05 / LASER TECHNOLOGY</small>
 
                 <a href="{{ url('/laser-welding-machine') }}"
                 class="product-title">
@@ -1907,11 +1907,11 @@
                         loading="lazy">
                 </div>
 
-            </a>
+            </a><br>
 
             <div class="product-info">
 
-                <small>06 / CASTING TECHNOLOGY</small><br>
+                <small>06 / CASTING TECHNOLOGY</small>
 
                 <a href="{{ url('/powder-investment-machine') }}"
                 class="product-title">
