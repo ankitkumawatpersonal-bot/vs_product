@@ -1478,7 +1478,7 @@
                     </div>
                 </div>
                 <div class="product-menu">
-                    <a href="#equipment"> Equipment <i class="fa-solid fa-chevron-down"></i></a>
+                    <a href="#equipment" class="product-link"> Equipment <i class="fa-solid fa-chevron-down"></i></a>
                     <div class="product-popup1">
                         <a href="/burnout-furnace"> Burnout Furnace</a>
                         <a href="/casting-equipment"> Casting Machine</a>

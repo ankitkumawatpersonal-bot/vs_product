@@ -2745,6 +2745,82 @@
     }
 }
 
+/* BURNOUT FURNACE IMAGE RESPONSIVE FIX */
+
+/* Desktop */
+.casting-intro > div:first-child,
+.casting-intro1 > div:first-child {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.casting-intro img,
+.casting-intro1 img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 900px) {
+    .casting-intro,
+    .casting-intro1 {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 55px 6%;
+    }
+
+    .casting-intro img,
+    .casting-intro1 img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .casting-intro .intro-text,
+    .casting-intro1 .intro-text {
+        text-align: center;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 600px) {
+    .casting-intro,
+    .casting-intro1 {
+        padding: 40px 18px;
+        gap: 25px;
+    }
+
+    .casting-intro img,
+    .casting-intro1 img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .intro-text h2 {
+        font-size: 27px;
+        line-height: 1.35;
+    }
+
+    .intro-text p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .gold-btn {
+        font-size: 13px;
+        padding: 12px 22px;
+    }
+}
 
     </style>
 </head>
@@ -2803,7 +2879,7 @@
                 <a href="/diamond-testing-machine"> Diamond Testing Machine </a>
                 <a href="/gold-testing-machine"> Gold Testing Machine </a>
                 <div class="product-menu">
-                    <a href="#cansumables" class="product-link">
+                    <a href="#about" class="product-link">
                         About <i class="fa-solid fa-chevron-down"></i>
                     </a>
                     <div class="product-popup3">
