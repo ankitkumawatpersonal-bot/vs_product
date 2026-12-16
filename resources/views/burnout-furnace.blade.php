@@ -967,6 +967,7 @@
             color: #b18a49;
             letter-spacing: 2px;
             font-weight: 600;
+            
         }.product-info h3 {
             font-size: 19px;
             margin: 12px 0;
@@ -1398,6 +1399,17 @@
     margin: 0 auto;
     border-radius: 5px;
 }
+.casting-intro1 img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
 
 @media (max-width: 768px) {
     .casting-intro {
@@ -1412,20 +1424,10 @@
         max-height: 480px;
         object-fit: contain;
     }
-}
 
-.casting-intro1 img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-    max-height: 550px;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto;
-    border-radius: 5px;
-}
-
-@media (max-width: 768px) {
+    .product-info small{
+        padding-top:50px;
+    }
     .casting-intro1 {
         grid-template-columns: 1fr;
         gap: 30px;
@@ -1439,6 +1441,9 @@
         object-fit: contain;
     }
 }
+
+
+
     </style>
 </head>
 <body>
@@ -1486,11 +1491,8 @@
                 <div class="product-menu">
                     <a href="#cansumables" class="product-link"> Cansumables<i class="fa-solid fa-chevron-down"></i></a>
                     <div class="product-popup2">
-                        <!-- <a href="/chemical-cansumables"> Chemical Cansumables </a> -->
                         <a href="/elctro-polish-chemical"> Elctro Polish Chemical </a>
                         <a href="/plating-solution"> Plating Solution </a>
-                        <!-- <a href="/burnout-furnace"> Burnout Furnace</a> -->
-                        <!-- <a href="/microscope"> Microscope </a> -->
                         <a href="/micro-motor"> Micro Motor </a>
                     </div>
                 </div>
