@@ -1653,8 +1653,8 @@
 }
 
 #introLoader img {
-    width: 150px;
-    max-width: 60%;
+    width: 350px;
+    max-width: 90%;
     height: auto;
     opacity: 0;
     animation: logoIntro 1.5s ease forwards;
@@ -2893,7 +2893,7 @@
 
                         <div class="alloy">
 
-                            <h1> Legor Rhodium Plating Solutions</h1>
+                            <h1> Legor Plating Solutions</h1>
 
                             <h2>Brilliant Shine. Lasting Protection.</h2>
 
@@ -2903,7 +2903,7 @@
                                 Long-Lasting Jewellery Finish.
                             </p>
 
-                            <a href="/rhodium-machine" class="slide-btn2">
+                            <a href="/plating-solution" class="slide-btn2">
                                 Our Products
                             </a>
 
@@ -3049,6 +3049,168 @@
 
                 </div>
 
+                <!-- SLIDE 7 -->
+
+                <div class="slide">
+
+                    <div class="slide-content1">
+
+                        <img
+                            class="legor"
+                            src="{{ asset('casting intro.png') }}"
+                            alt="Legor Alloys"
+                        >
+
+                        <div class="alloy">
+
+                            <h1> Casting Machine</h1>
+
+                            <h2>Advanced Casting Machine</h2>
+
+                            <p>
+                                Advanced melting and casting technology designed for precision, efficiency and consistent results in jewellery manufacturing.
+                            </p>
+
+                            <a href="/casting-equipment" class="slide-btn1">
+                                Our Products
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SLIDE 8 -->
+
+                <div class="slide">
+
+                    <div class="slide-content1">
+
+                        <img
+                            class="legor"
+                            src="{{ asset('rhodium machine1.png') }}"
+                            alt="Legor Alloys"
+                        >
+
+                        <div class="alloy">
+
+                            <h1>Rhodium Machine</h1>
+
+                            <h2>Advanced Rhodium Machine</h2>
+
+                            <p>
+                                Designed for precise rhodium plating, consistent 
+                                finishing and brilliant shine in jewellery manufacturing.
+                            </p>
+
+                            <a href="/rhodium-machine" class="slide-btn1">
+                                Our Products
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SLIDE 9 -->
+
+                <div class="slide">
+
+                    <div class="slide-content1">
+
+                        <img
+                            class="legor"
+                            src="{{ asset('laser welding.png') }}"
+                            alt="Legor Alloys"
+                        >
+
+                        <div class="alloy">
+
+                            <h1>Laser Welding Machine</h1>
+
+                            <h2>Advanced Laser Welding Solutions</h2>
+
+                            <p>
+                                Precision laser welding technology designed for accurate 
+                                repairs, seamless metal joining and superior finishing in jewellery manufacturing.
+                            </p>
+
+                            <a href="/laser-welding-machine" class="slide-btn1">
+                                Our Products
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SLIDE 10 -->
+
+                <div class="slide">
+
+                    <div class="slide-content1">
+
+                        <img
+                            class="legor"
+                            src="{{ asset('elite.png') }}"
+                            alt="Legor Alloys"
+                        >
+
+                        <div class="alloy">
+
+                            <h1>Diamond Testing Machine</h1>
+
+                            <h2>Advanced Diamond Detection Solutions</h2>
+
+                            <p>
+                                Advanced detection technology designed for reliable diamond identification and efficient screening in the jewellery industry.
+                            </p>
+
+                            <a href="/diamond-testing-machine" class="slide-btn1">
+                                Our Products
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SLIDE 11 -->
+
+                <div class="slide">
+
+                    <div class="slide-content1">
+
+                        <img
+                            class="legor"
+                            src="{{ asset('gold testing.png') }}"
+                            alt="Legor Alloys"
+                        >
+
+                        <div class="alloy">
+
+                            <h1>Gold Testing Machine</h1>
+
+                            <h2>Advanced Gold Testing Solutions</h2>
+
+                            <p>
+                                Advanced testing technology designed for accurate 
+                                gold purity analysis and reliable metal composition results.
+                            </p>
+
+                            <a href="/gold-testing-machine" class="slide-btn1">
+                                Our Products
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
             <!-- PREVIOUS BUTTON -->
 
             <button
@@ -3098,8 +3260,16 @@
                 <span class="dot"
                     onclick="currentSlide(6)"></span>
 
-                <!-- <span class="dot"
-                    onclick="currentSlide(6)"></span> -->
+                <span class="dot"
+                    onclick="currentSlide(7)"></span>
+                <span class="dot"
+                    onclick="currentSlide(8)"></span>
+                <span class="dot"
+                    onclick="currentSlide(9)"></span>
+                <span class="dot"
+                    onclick="currentSlide(10)"></span>
+                <span class="dot"
+                    onclick="currentSlide(11)"></span>
             </div>
 
         </section>

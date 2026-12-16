@@ -176,8 +176,8 @@ section.alt{background:linear-gradient(180deg,#fff,#fffafa)}
 }
 
 #introLoader img {
-    width: 150px;
-    max-width: 60%;
+    width: 350px;
+    max-width: 90%;
     height: auto;
     opacity: 0;
     animation: logoIntro 1.5s ease forwards;
